@@ -8,6 +8,6 @@ RUN pip3 install --no-cache-dir -r requirements.txt
 
 COPY app.py .
 
-EXPOSE 5050
+EXPOSE 5000
 
 CMD ["python", "app.py"]
