@@ -1,0 +1,14 @@
+﻿version: '3.8'
+
+services:
+  flask-app:
+    build: .
+    ports:
+      - "5050:5050"
+    container_name: flask-container
+
+  gateway:
+    build: ./gateway
+    ports:
+      - "8080:8080"
+    container_name: gateway-container
